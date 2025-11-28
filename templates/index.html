@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kółko i Krzyżyk - RL Bot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Kółko i Krzyżyk</h1>
+            <h2>z Botem Uczenia przez Wzmocnienie</h2>
+        </header>
+
+        <div class="game-controls">
+            <div class="mode-selection">
+                <h3>Wybierz tryb gry:</h3>
+                <button id="btn-player-vs-bot" class="mode-btn active">Gracz vs Bot</button>
+                <button id="btn-bot-vs-bot" class="mode-btn">Bot vs Bot</button>
+            </div>
+            <button id="btn-new-game" class="new-game-btn">Nowa Gra</button>
+        </div>
+
+        <div class="game-info">
+            <div id="status-message" class="status-message">Wybierz tryb i rozpocznij nową grę</div>
+            <div id="current-player" class="current-player"></div>
+        </div>
+
+        <div class="game-board-container">
+            <div id="game-board" class="game-board">
+                <!-- Plansza zostanie wygenerowana przez JavaScript -->
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Gracz (X):</span>
+                <span id="player-wins" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Bot (O):</span>
+                <span id="bot-wins" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Remisy:</span>
+                <span id="draws" class="stat-value">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
+

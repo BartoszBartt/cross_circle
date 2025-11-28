@@ -1,0 +1,18 @@
+[project]
+name = "cross-circle-rl"
+version = "1.0.0"
+description = "Kółko i krzyżyk z botem uczenia przez wzmocnienie"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "flask>=3.0.0",
+    "flask-cors>=4.0.0",
+    "numpy>=1.24.0",
+    "gym>=0.26.0",
+    "matplotlib>=3.7.0",
+    "pandas>=2.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
